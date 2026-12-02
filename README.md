@@ -1,32 +1,109 @@
-Greetings! I'm TechnicalYadi, a Cybersecurity Enthusiast. 👋
+<div align="center">
 
-<!--
-*TechnicalYadi/TechnicalYadi* is a ✨ special ✨ repository because its README.md (this file) appears on your GitHub profile.
--->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=00F0FF&center=true&vCenter=true&width=650&lines=Cybersecurity+Enthusiast;Ethical+Hacker+%7C+Penetration+Tester;Founder+%40+Zero+Trace+Security;B.Tech+CSE+Student" alt="Typing SVG" />
 
-# Hi there, I'm Yadi! 👋
+# 👋 Hi, I'm **TechnicalYadi**
 
-## About Me
+### *aka Yadi — I break things legally, so no one else can break them illegally.* 🛡️
 
-- 🔭 I’m currently working on improving my skills in ethical hacking and cybersecurity.
-- 🌱 I’m currently learning Kali Linux tools, Python scripting, and data structures.
-- 💻 I love exploring open-source tools and Linux-based systems.
-- 👯 I’m looking to collaborate on tech projects related to security, automation, and system tools.
-- 🤔 I’m looking for help with real-world project building and bug hunting.
-- 📫 How to reach me for collaboration with us :
--  INSTAGRAM ID 👉👉 y_s_sidhu_
--  EMAIL ME ⏭️⏭️ insanyadwinder688@gmail.com
-- 
-- ⚡ Fun fact: I can configure and use Kali Linux tools like a pro — and I tie turbans too!
+[![Profile Views](https://komarev.com/ghpvc/?username=TechnicalYadi&color=00F0FF&style=flat-square)](https://github.com/TechnicalYadi)
+[![GitHub](https://img.shields.io/badge/GitHub-TechnicalYadi-181717?style=flat-square&logo=github)](https://github.com/TechnicalYadi)
+[![Instagram](https://img.shields.io/badge/Instagram-%40zerotracesecurity.zts-E4405F?style=flat-square&logo=instagram)](https://www.instagram.com/zerotracesecurity.zts)
+[![YouTube](https://img.shields.io/badge/YouTube-%40ZeroTraceSecurity-FF0000?style=flat-square&logo=youtube)](https://www.youtube.com/@ZeroTraceSecurity)
+[![Website](https://img.shields.io/badge/Website-Zero_Trace_Security-00F0FF?style=flat-square&logo=cloudflare)](https://zero.tracesecurity-zts.workers.dev)
 
-- -->
-
-## Skills
-
-- Programming: Python, Bash
-- Tools: Kali Linux, Wireshark, Nmap, Burp Suite
-- Concepts: Ethical Hacking, Networking Basics, Data Structures
+</div>
 
 ---
 
-Thanks for visiting my profile!
+## 🛡️ About Me
+
+- 🔭 **Founder & CEO** of [**Zero Trace Security**](https://zero.tracesecurity-zts.workers.dev) — cybersecurity education, practical labs & security tools
+- 🎓 **B.Tech CSE student** — learning by building, breaking & fixing real systems
+- 💻 I build **security tools** — scanners, guards & labs, not toy scripts
+- 🐞 **Bug bounty hunter** — hunting on Bugcrowd, HackerOne & Intigriti (in scope, always)
+- 🌱 Currently deep into **WAPT, network security & Python automation**
+- ⚡ Fun fact: I can configure Kali Linux tools like a pro — and I tie turbans too!
+
+---
+
+## 🚀 Flagship Projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| [**ZTS AI Scanner**](https://zero.tracesecurity-zts.workers.dev) | Android app that scans any website for 180+ vulnerabilities with a VirusTotal-style risk report, plus a link safety checker | Flutter · Dart · Cloudflare Workers · D1 |
+| **Permission Guard** | See every app on your phone + every permission it holds, with a risk score for each | Flutter · Kotlin |
+| **Bluetooth Investigator Lab** | Legal BLE scan, log & lab-only disconnect toolkit for investigators | Flutter · Bluetooth LE |
+| [**pdf-convertor**](https://github.com/TechnicalYadi/pdf-convertor) | PDF conversion utilities | Python |
+| [**Notes-Hub**](https://github.com/TechnicalYadi/Notes-Hub) | B.Tech notes, organised in one place | HTML |
+| [**Free-Video-MP4**](https://github.com/TechnicalYadi/Free-Video-MP4) | Video tools for the web | JavaScript |
+
+---
+
+## 🧰 Tech Stack
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-0A0A0A?style=for-the-badge&logo=nmap&logoColor=white)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
+![Metasploit](https://img.shields.io/badge/Metasploit-111111?style=for-the-badge&logo=metasploit&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![SQLMap](https://img.shields.io/badge/SQLMap-000000?style=for-the-badge&logo=sqlite&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=TechnicalYadi&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TechnicalYadi&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=TechnicalYadi&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</div>
+
+---
+
+## 🐍 Contribution Snake
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/TechnicalYadi/TechnicalYadi/output/github-contribution-grid-snake.svg" alt="Contribution Snake" />
+</div>
+
+---
+
+## 🌐 Zero Trace Security
+
+> **Zero Trace Security** — *Learn. Practice. Secure.*
+> Free cybersecurity education, practical labs and security tools for beginners.
+>
+> 🔗 **Website:** https://zero.tracesecurity-zts.workers.dev
+> 📸 **Instagram:** [@zerotracesecurity.zts](https://www.instagram.com/zerotracesecurity.zts)
+> ▶️ **YouTube:** [@ZeroTraceSecurity](https://www.youtube.com/@ZeroTraceSecurity)
+
+---
+
+## 🤝 Connect with Me
+
+[![Instagram](https://img.shields.io/badge/Instagram-y_s_sidhu_-E4405F?style=for-the-badge&logo=instagram)](https://www.instagram.com/y_s_sidhu_)
+[![Instagram ZTS](https://img.shields.io/badge/Instagram-zerotracesecurity.zts-E4405F?style=for-the-badge&logo=instagram)](https://www.instagram.com/zerotracesecurity.zts)
+[![YouTube](https://img.shields.io/badge/YouTube-ZeroTraceSecurity-FF0000?style=for-the-badge&logo=youtube)](https://www.youtube.com/@ZeroTraceSecurity)
+[![Email](https://img.shields.io/badge/Email-insanyadwinder688@gmail.com-D14836?style=for-the-badge&logo=gmail)](mailto:insanyadwinder688@gmail.com)
+
+---
+
+<div align="center">
+
+### 💬 *"Security is not a product, it's a process."*
+
+**Thanks for visiting my profile!** — *TechnicalYadi* 🛡️
+
+</div>
