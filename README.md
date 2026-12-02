@@ -4,7 +4,7 @@
 
 # 👋 Hi, I'm **TechnicalYadi**
 
-### *aka Yadi — I break things legally, so no one else can break them illegally.* 🛡️
+### *aka Yadi — learning security by breaking things the legal way.* 🛡️
 
 [![Profile Views](https://komarev.com/ghpvc/?username=TechnicalYadi&color=00F0FF&style=flat-square)](https://github.com/TechnicalYadi)
 [![GitHub](https://img.shields.io/badge/GitHub-TechnicalYadi-181717?style=flat-square&logo=github)](https://github.com/TechnicalYadi)
@@ -20,10 +20,10 @@
 
 - 🔭 **Founder & CEO** of [**Zero Trace Security**](https://zero.tracesecurity-zts.workers.dev) — cybersecurity education, practical labs & security tools
 - 🎓 **B.Tech CSE student** — learning by building, breaking & fixing real systems
-- 💻 I build **security tools** — scanners, guards & labs, not toy scripts
+- 💻 I build **security tools** — scanners, guards & labs
 - 🐞 **Bug bounty hunter** — hunting on Bugcrowd, HackerOne & Intigriti (in scope, always)
 - 🌱 Currently deep into **WAPT, network security & Python automation**
-- ⚡ Fun fact: I can configure Kali Linux tools like a pro — and I tie turbans too!
+- ⚡ Fun fact: I enjoy working with Kali Linux tools — and I tie turbans too!
 
 ---
 
@@ -31,7 +31,7 @@
 
 | Project | What it does | Stack |
 |---|---|---|
-| [**ZTS AI Scanner**](https://zero.tracesecurity-zts.workers.dev) | Android app that scans any website for 180+ vulnerabilities with a VirusTotal-style risk report, plus a link safety checker | Flutter · Dart · Cloudflare Workers · D1 |
+| [**ZTS AI Scanner**](https://zero.tracesecurity-zts.workers.dev) | Android app that scans websites for 180+ vulnerabilities with a VirusTotal-style risk report, plus a link safety checker | Flutter · Dart · Cloudflare Workers · D1 |
 | **Permission Guard** | See every app on your phone + every permission it holds, with a risk score for each | Flutter · Kotlin |
 | **Bluetooth Investigator Lab** | Legal BLE scan, log & lab-only disconnect toolkit for investigators | Flutter · Bluetooth LE |
 | [**pdf-convertor**](https://github.com/TechnicalYadi/pdf-convertor) | PDF conversion utilities | Python |
