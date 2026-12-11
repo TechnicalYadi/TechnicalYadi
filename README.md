@@ -23,7 +23,6 @@
 - 💻 I build **security tools** — scanners, guards & labs
 - 🐞 **Bug bounty hunter** — hunting on Bugcrowd, HackerOne & Intigriti (in scope, always)
 - 🌱 Currently deep into **WAPT, network security & Python automation**
-- ⚡ Fun fact: I enjoy working with Kali Linux tools — and I tie turbans too!
 
 ---
 
