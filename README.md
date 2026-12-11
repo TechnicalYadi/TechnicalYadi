@@ -97,7 +97,7 @@
 [![Instagram](https://img.shields.io/badge/Instagram-y_s_sidhu_-E4405F?style=for-the-badge&logo=instagram)](https://www.instagram.com/y_s_sidhu_)
 [![Instagram ZTS](https://img.shields.io/badge/Instagram-zerotracesecurity.zts-E4405F?style=for-the-badge&logo=instagram)](https://www.instagram.com/zerotracesecurity.zts)
 [![YouTube](https://img.shields.io/badge/YouTube-ZeroTraceSecurity-FF0000?style=for-the-badge&logo=youtube)](https://www.youtube.com/@ZeroTraceSecurity)
-[![Email](https://img.shields.io/badge/Email-insanyadwinder688@gmail.com-D14836?style=for-the-badge&logo=gmail)](mailto:insanyadwinder688@gmail.com)
+[![Email](https://img.shields.io/badge/Email-technicalyadi@gmail.com-D14836?style=for-the-badge&logo=gmail)](mailto:technicalyadi@gmail.com)
 
 ---
 
