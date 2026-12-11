@@ -31,10 +31,6 @@
 | Project | What it does | Stack |
 |---|---|---|
 | [**ZTS AI Scanner**](https://zero.tracesecurity-zts.workers.dev) | Android app that scans websites for 180+ vulnerabilities with a VirusTotal-style risk report, plus a link safety checker | Flutter · Dart · Cloudflare Workers · D1 |
-| **Permission Guard** | See every app on your phone + every permission it holds, with a risk score for each | Flutter · Kotlin |
-| **GhostCNAME** | Subdomain takeover scanner — finds dangling DNS records pointing at services where the resource no longer exists | Python |
-| **TokenScope** | JWT security analyzer — checks tokens for weak secrets, alg=none, missing expiry and risky claims | Python |
-| **CertWatch** | Certificate Transparency monitor — watches for new certificates and flags lookalike (typosquat) domains | Python |
 | [**pdf-convertor**](https://github.com/TechnicalYadi/pdf-convertor) | PDF conversion utilities | Python |
 | [**Notes-Hub**](https://github.com/TechnicalYadi/Notes-Hub) | B.Tech notes, organised in one place | HTML |
 | [**Free-Video-MP4**](https://github.com/TechnicalYadi/Free-Video-MP4) | Video tools for the web | JavaScript |
