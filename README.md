@@ -4,7 +4,7 @@
 
 # 👋 Hi, I'm **TechnicalYadi**
 
-### *aka Yadi — learning security by breaking things the legal way.* 🛡️
+### *Learning security by breaking things the legal way.* 🛡️
 
 [![Profile Views](https://komarev.com/ghpvc/?username=TechnicalYadi&color=00F0FF&style=flat-square)](https://github.com/TechnicalYadi)
 [![GitHub](https://img.shields.io/badge/GitHub-TechnicalYadi-181717?style=flat-square&logo=github)](https://github.com/TechnicalYadi)
