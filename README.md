@@ -18,7 +18,7 @@
 
 ## 🛡️ About Me
 
-- 🔭 **Founder & CEO** of [**Zero Trace Security**](https://zero.tracesecurity-zts.workers.dev) — cybersecurity education, practical labs & security tools
+- 🔭 **Founder** of [**Zero Trace Security**](https://zero.tracesecurity-zts.workers.dev) — cybersecurity education, practical labs & security tools
 - 🎓 **B.Tech CSE student** — learning by building, breaking & fixing real systems
 - 💻 I build **security tools** — scanners, guards & labs
 - 🐞 **Bug bounty hunter** — hunting on Bugcrowd, HackerOne & Intigriti (in scope, always)
